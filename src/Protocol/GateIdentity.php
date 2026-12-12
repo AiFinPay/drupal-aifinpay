@@ -16,7 +16,7 @@ use Drupal\aifinpay\Policy\FreeReaders;
 final class GateIdentity {
 
   /** This module's version; a test keeps it equal to aifinpay.info.yml and the CHANGELOG. */
-  public const VERSION = '1.4.0';
+  public const VERSION = '1.4.1';
 
   public const PKG = 'drupal';
 

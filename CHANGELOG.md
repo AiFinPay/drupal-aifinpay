@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.1
+
+- The 402's `how_to_pay` asks for `quote_authorization`, word for word the
+  hosted 402 and `@aifinpay/gate` 0.17.1: the quote example carries
+  `"quote_authorization":"<signed by the payer wallet>"` after `payer` and the
+  step says what it is; the settle step says to send the quote's
+  `settlement_call` exactly as returned. `POST /v1/quote` refuses an EVM quote
+  without `quote_authorization`, so an agent that followed the old step never
+  got a price.
+
 ## 1.4.0
 
 - Every request to AiFinPay with the merchant secret (gate events, receipt use,
