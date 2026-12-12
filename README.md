@@ -132,8 +132,8 @@ meant to be public. A site without the key at all is treated as `off`.
 ## What the module tells AiFinPay
 
 - **Who it is.** Every request it makes with your merchant secret carries
-  `User-Agent: aifinpay-gate-drupal/1.4.0` and
-  `AIFP-Gate: pkg=drupal; ver=1.4.0; platform=drupal11; mode=shadow; charge=agents`:
+  `User-Agent: aifinpay-gate-drupal/1.4.1` and
+  `AIFP-Gate: pkg=drupal; ver=1.4.1; platform=drupal11; mode=shadow; charge=agents`:
   the module version, the Drupal major version, the mode and **Who reads for
   free** at that moment.
 - **The connect code**, once, to `POST https://api.aifinpay.io/v1/merchants/connect`.
